@@ -1,8 +1,21 @@
 <resources>
-    <string name="app_name">Mobdev</string>
-    <string name="no_permission">Нет разрешения на чтение контактов</string>
-    <string name="request_permission">Запросить разрешение</string>
-    <string name="no_contacts">Контакты не найдены</string>
-    <string name="phone_label">Телефон</string>
-    <string name="email_label">Email</string>
+    <string name="app_name">Mobdev Chat</string>
+    <string name="login_title">Вход</string>
+    <string name="login">Логин</string>
+    <string name="password">Пароль</string>
+    <string name="sign_in">Войти</string>
+    <string name="sign_out">Выйти</string>
+    <string name="chats">Чаты</string>
+    <string name="empty_chats">Чаты не найдены</string>
+    <string name="choose_chat">Выберите чат</string>
+    <string name="back_to_chats">К чатам</string>
+    <string name="message">Сообщение</string>
+    <string name="send">Отправить</string>
+    <string name="load_more">Загрузить ещё</string>
+    <string name="close">Закрыть</string>
+    <string name="loading">Загрузка…</string>
+    <string name="empty_messages">Сообщений пока нет</string>
+    <string name="image">Картинка</string>
+    <string name="error">Ошибка</string>
+    <string name="ok">OK</string>
 </resources>
