@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Mobdev Chat</string>
+    <string name="app_name">mobdev chat lab4</string>
     <string name="login_title">Вход</string>
     <string name="login">Логин</string>
     <string name="password">Пароль</string>

@@ -266,7 +266,7 @@ private fun MessagesScreen(
             text = state.draft,
             onTextChange = viewModel::setDraft,
             onSend = viewModel::sendMessage,
-            enabled = !state.isLoading
+            enabled = !state.isLoading && state.isOnline
         )
         Loading(state.isLoading)
     }
