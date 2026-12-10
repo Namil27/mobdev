@@ -1,36 +1,4 @@
-Лабораторная работа № 2 — запуск на твоём компьютере
+~/Android/Sdk/emulator/emulator -avd Pixel_8_API_35 -gpu swiftshader -feature -Vulkan -no-snapshot-load
 
-1. В первом терминале запустить эмулятор и оставить терминал открытым:
-   ~/Android/Sdk/emulator/emulator -avd Pixel_8_API_35 -gpu swiftshader -feature -Vulkan -no-snapshot-load
-
-2. Дождаться загрузки Android. Во втором терминале запустить приложение:
-   cd ~/Projects/mobdev
-   ~/opt/flutter/bin/flutter run -d emulator-5554
-
-   Для завершения flutter run нажать q.
-
-3. Для демонстрации отказа в доступе после первого запуска:
-   На экране приложения нажать «Запросить доступ» → «Не разрешать».
-   Затем повторить запрос или открыть настройки из приложения.
-
-   Если доступ был выдан раньше: завершить flutter run клавишей q,
-   сбросить данные только этого приложения и запустить его снова:
-   ~/Android/Sdk/platform-tools/adb shell pm clear io.github.namil27.contacts_lab2
-   ~/opt/flutter/bin/flutter run -d emulator-5554
-
-4. Для добавления демонстрационных данных:
-   Открыть системное приложение «Контакты» в эмуляторе и создать
-   несколько записей. Одной записи добавить два телефона, email
-   и организацию. Вернуться в приложение и нажать «Обновить».
-
-5. Для демонстрации поворота экрана можно использовать кнопки
-   поворота на панели эмулятора. После поворота поиск и сортировка
-   должны сохраниться.
-
-6. Необязательная проверка перед защитой (в новом терминале или после q):
-   cd ~/Projects/mobdev
-   ~/opt/flutter/bin/flutter analyze
-   ~/opt/flutter/bin/flutter test
-   ~/opt/flutter/bin/flutter build apk --debug
-
-APK после сборки: build/app/outputs/flutter-apk/app-debug.apk
+cd ~/Projects/mobdev
+~/opt/flutter/bin/flutter run -d emulator-5554
