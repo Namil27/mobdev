@@ -2,5 +2,3 @@
 
 cd ~/Projects/mobdev
 ~/opt/flutter/bin/flutter run -d emulator-5554
-
-https://faerytea.name/adduser.html
