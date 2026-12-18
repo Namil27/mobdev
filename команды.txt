@@ -1,4 +1,6 @@
-~/Android/Sdk/emulator/emulator -avd Pixel_8_API_35 -gpu swiftshader -feature -Vulkan -no-snapshot-load
+   ~/Android/Sdk/emulator/emulator -avd Pixel_8_API_35 -gpu swiftshader -feature -Vulkan -no-snapshot-load
 
-cd ~/Projects/mobdev
-~/opt/flutter/bin/flutter run -d emulator-5554
+   cd ~/Projects/mobdev
+   ~/opt/flutter/bin/flutter run -d emulator-5554
+
+   ~/Android/Sdk/platform-tools/adb shell pm clear io.github.namil27.contacts_lab2
